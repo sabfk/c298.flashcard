@@ -1,0 +1,7 @@
+{
+  "theme": "dark",
+  "font_size": "medium",
+  "daily_goal": 20,
+  "show_timer": true,
+  "auto_reveal": false
+}
