@@ -1,0 +1,92 @@
+# 🃏 Flashcard Study App
+
+A desktop flashcard application built with Python. Create decks, study with spaced repetition, and track your progress over time.
+
+---
+
+## Libraries Used
+
+| Library | Purpose |
+|---|---|
+| `tkinter` | Desktop GUI — all windows, buttons, and layouts |
+| `sqlite3` | Local database — stores decks, cards, and sessions |
+| `matplotlib` | Stats charts — accuracy over time, heatmap, forecast |
+| `Pillow` | Image support on cards |
+
+---
+
+## How to Run
+
+```bash
+pip install matplotlib pillow
+python main.py
+```
+
+---
+
+## Features
+
+- Create and manage multiple decks
+- Add cards with a question, answer, hint, and tags
+- **Spaced repetition (SM-2)** — cards are scheduled based on how well you know them
+- Study modes: Due Only, All Cards, Random 20
+- Stats screen with accuracy charts, 14-day forecast, and activity heatmap
+- Global search across all decks
+- CSV import/export
+- Backup and restore database
+- Daily goal tracker and streak counter
+- Dark/light theme
+
+---
+
+## How to Study
+
+1. Go to **Decks** and click **Study**
+2. Choose a mode and hit **Start Studying**
+3. Read the question, click **Flip Card** to reveal the answer
+4. Rate yourself: **Forgot / Hard / Good / Easy**
+5. The app schedules when you'll see each card again automatically
+
+---
+
+## Project Structure
+
+```
+flashcard_v2/
+├── main.py              # Entry point
+├── app/
+│   ├── gui.py           # All screens and UI
+│   ├── database.py      # SQLite operations
+│   ├── study.py         # Study session logic
+│   └── settings.py      # Theme and user settings
+└── data/
+    └── flashcards.db    # Auto-created on first run
+```
+
+---
+
+## Time Log
+
+| Commit | Date | Author | Hours | What was done |
+|--------|------|--------|-------|---------------|
+| 1 | Apr 18, 2026 | Omar Aun | 3.5 hrs | Project setup, folder structure, main.py entry point, initial README |
+| 2 | Apr 19, 2026 | Sabri Feki | 4 hrs | Designed SQLite schema — decks, cards, sessions, streak tables, foreign keys |
+| 3 | Apr 20, 2026 | Omar Aun | 5 hrs | Implemented SM-2 spaced repetition algorithm, tested interval calculations |
+| 4 | Apr 21, 2026 | Sabri Feki | 3 hrs | Built Home screen, sidebar navigation, breadcrumb header, theme toggle |
+| 5 | Apr 22, 2026 | Omar Aun | 4.5 hrs | Deck screen — create, edit, delete, duplicate, color picker, CSV import/export |
+| 6 | Apr 23, 2026 | Sabri Feki | 5 hrs | Card editor dialog — question, answer, hint, tags, image upload, tag filter bar |
+| 7 | Apr 24, 2026 | Omar Aun | 4 hrs | Study screen — flip button, rating buttons, live card timer, hint reveal |
+| 8 | Apr 24, 2026 | Sabri Feki | 3 hrs | Session summary screen, retry wrong cards, streak and daily progress logging |
+| 9 | Apr 25, 2026 | Omar Aun | 5.5 hrs | Stats screen — matplotlib accuracy chart, cards/day bar chart, heatmap, forecast |
+| 10 | Apr 26, 2026 | Sabri Feki | 4.5 hrs | Search screen, settings screen, daily goal tracker, bug fixes, final testing |
+
+**Total hours: 42 hrs** (Omar: 22.5 hrs · Sabri: 19.5 hrs)
+
+---
+
+## Team
+
+| Name | GitHub |
+|------|--------|
+| Omar Aun | |
+| Sabri Feki | |
